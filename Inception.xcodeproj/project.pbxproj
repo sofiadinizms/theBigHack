@@ -3,20 +3,19 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 48;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		7912E5251F0F3051003FE68F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7912E5241F0F3051003FE68F /* AppDelegate.swift */; };
-		7912E52A1F0F3051003FE68F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7912E5281F0F3051003FE68F /* Main.storyboard */; };
 		7912E52D1F0F3051003FE68F /* Inception.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 7912E52B1F0F3051003FE68F /* Inception.xcdatamodeld */; };
 		7912E52F1F0F3051003FE68F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7912E52E1F0F3051003FE68F /* Assets.xcassets */; };
-		7912E5321F0F3051003FE68F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7912E5301F0F3051003FE68F /* LaunchScreen.storyboard */; };
 		7912E53D1F0F3051003FE68F /* InceptionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7912E53C1F0F3051003FE68F /* InceptionTests.swift */; };
 		7912E5481F0F3051003FE68F /* InceptionUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7912E5471F0F3051003FE68F /* InceptionUITests.swift */; };
-		799B1A6D1F2F652000741CD0 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7912E5261F0F3051003FE68F /* ViewController.swift */; };
 		799B1A701F2F654900741CD0 /* CoreML.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 799B1A6F1F2F653800741CD0 /* CoreML.framework */; };
 		799B1A711F2F671000741CD0 /* Inceptionv3.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 799B1A6C1F2F642000741CD0 /* Inceptionv3.mlmodel */; };
+		BD688FCD2EAE15B600F1BC34 /* GameManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD688FCC2EAE15B200F1BC34 /* GameManager.swift */; };
+		BDC3A3D82EAE10A4004EFD32 /* Attempt1.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDC3A3D72EAE1090004EFD32 /* Attempt1.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -39,11 +38,8 @@
 /* Begin PBXFileReference section */
 		7912E5211F0F3051003FE68F /* Inception.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Inception.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7912E5241F0F3051003FE68F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		7912E5261F0F3051003FE68F /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		7912E5291F0F3051003FE68F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		7912E52C1F0F3051003FE68F /* Inception.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Inception.xcdatamodel; sourceTree = "<group>"; };
 		7912E52E1F0F3051003FE68F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		7912E5311F0F3051003FE68F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		7912E5331F0F3051003FE68F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		7912E5381F0F3051003FE68F /* InceptionTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = InceptionTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7912E53C1F0F3051003FE68F /* InceptionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InceptionTests.swift; sourceTree = "<group>"; };
@@ -54,7 +50,13 @@
 		7912E5551F0F39C0003FE68F /* Inception-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Inception-Bridging-Header.h"; sourceTree = "<group>"; };
 		799B1A6C1F2F642000741CD0 /* Inceptionv3.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = Inceptionv3.mlmodel; sourceTree = "<group>"; };
 		799B1A6F1F2F653800741CD0 /* CoreML.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreML.framework; path = System/Library/Frameworks/CoreML.framework; sourceTree = SDKROOT; };
+		BD688FCC2EAE15B200F1BC34 /* GameManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameManager.swift; sourceTree = "<group>"; };
+		BDC3A3D72EAE1090004EFD32 /* Attempt1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Attempt1.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		BDC3A3DA2EAE1363004EFD32 /* New Folder */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "New Folder"; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		7912E51E1F0F3051003FE68F /* Frameworks */ = {
@@ -106,12 +108,12 @@
 		7912E5231F0F3051003FE68F /* Inception */ = {
 			isa = PBXGroup;
 			children = (
+				BD688FCC2EAE15B200F1BC34 /* GameManager.swift */,
+				BDC3A3DA2EAE1363004EFD32 /* New Folder */,
+				BDC3A3D72EAE1090004EFD32 /* Attempt1.swift */,
 				799B1A6C1F2F642000741CD0 /* Inceptionv3.mlmodel */,
 				7912E5241F0F3051003FE68F /* AppDelegate.swift */,
-				7912E5261F0F3051003FE68F /* ViewController.swift */,
-				7912E5281F0F3051003FE68F /* Main.storyboard */,
 				7912E52E1F0F3051003FE68F /* Assets.xcassets */,
-				7912E5301F0F3051003FE68F /* LaunchScreen.storyboard */,
 				7912E5331F0F3051003FE68F /* Info.plist */,
 				7912E52B1F0F3051003FE68F /* Inception.xcdatamodeld */,
 				7912E5551F0F39C0003FE68F /* Inception-Bridging-Header.h */,
@@ -159,6 +161,9 @@
 			buildRules = (
 			);
 			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BDC3A3DA2EAE1363004EFD32 /* New Folder */,
 			);
 			name = Inception;
 			productName = Inception;
@@ -214,7 +219,6 @@
 					7912E5201F0F3051003FE68F = {
 						CreatedOnToolsVersion = 9.0;
 						LastSwiftMigration = 0900;
-						ProvisioningStyle = Manual;
 					};
 					7912E5371F0F3051003FE68F = {
 						CreatedOnToolsVersion = 9.0;
@@ -251,9 +255,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7912E5321F0F3051003FE68F /* LaunchScreen.storyboard in Resources */,
 				7912E52F1F0F3051003FE68F /* Assets.xcassets in Resources */,
-				7912E52A1F0F3051003FE68F /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -278,9 +280,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BD688FCD2EAE15B600F1BC34 /* GameManager.swift in Sources */,
 				799B1A711F2F671000741CD0 /* Inceptionv3.mlmodel in Sources */,
+				BDC3A3D82EAE10A4004EFD32 /* Attempt1.swift in Sources */,
 				7912E52D1F0F3051003FE68F /* Inception.xcdatamodeld in Sources */,
-				799B1A6D1F2F652000741CD0 /* ViewController.swift in Sources */,
 				7912E5251F0F3051003FE68F /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -315,25 +318,6 @@
 			targetProxy = 7912E5441F0F3051003FE68F /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
-
-/* Begin PBXVariantGroup section */
-		7912E5281F0F3051003FE68F /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				7912E5291F0F3051003FE68F /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
-		7912E5301F0F3051003FE68F /* LaunchScreen.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				7912E5311F0F3051003FE68F /* Base */,
-			);
-			name = LaunchScreen.storyboard;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		7912E54A1F0F3052003FE68F /* Debug */ = {
@@ -434,7 +418,8 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
-				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -444,11 +429,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				CODE_SIGN_STYLE = Manual;
-				DEVELOPMENT_TEAM = "";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = Z4T4DUM2DD;
 				INFOPLIST_FILE = Inception/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.iostreamh.inception;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -464,11 +453,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				CODE_SIGN_STYLE = Manual;
-				DEVELOPMENT_TEAM = "";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = Z4T4DUM2DD;
 				INFOPLIST_FILE = Inception/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.iostreamh.inception;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -485,7 +478,11 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				DEVELOPMENT_TEAM = 65D3B6N69X;
 				INFOPLIST_FILE = InceptionTests/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.iostreamh.InceptionTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.0;
@@ -501,7 +498,11 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				DEVELOPMENT_TEAM = 65D3B6N69X;
 				INFOPLIST_FILE = InceptionTests/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.iostreamh.InceptionTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.0;
@@ -516,7 +517,11 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				DEVELOPMENT_TEAM = 65D3B6N69X;
 				INFOPLIST_FILE = InceptionUITests/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.iostreamh.InceptionUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.0;
@@ -531,7 +536,11 @@
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				DEVELOPMENT_TEAM = 65D3B6N69X;
 				INFOPLIST_FILE = InceptionUITests/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.iostreamh.InceptionUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.0;

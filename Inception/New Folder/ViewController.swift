@@ -82,6 +82,7 @@ class ViewController: UIViewController, AVCaptureVideoDataOutputSampleBufferDele
                 let output = try? model.prediction(image: pixelBuffer)
                 DispatchQueue.main.async {
                     self.resizedImage.image = uiImage
+                    print(output?.classLabel)
                     self.predictionLabel.text = output?.classLabel ?? "I don't know! 😞"
                 }
             }
